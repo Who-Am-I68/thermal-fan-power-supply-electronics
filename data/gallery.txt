@@ -1,0 +1,16 @@
+# رقم الصورة | الوصف (اختياري)
+01 | Soldering PCB board
+02 | Close-up soldering work
+03 | Holding completed PCB
+04 | Workstation with soldering tools
+05 | PCB traces and soldering
+06 | Team member soldering
+07 | Working with breadboard
+08 | Completed PCB design
+09 | Electronic components on board
+10 | Breadboard circuit project
+11 | Breadboard with potentiometer
+12 | Etched PCB board
+13 | PCB in etching solution
+14 | IC circuit on breadboard
+15 | Capacitor circuit assembly
